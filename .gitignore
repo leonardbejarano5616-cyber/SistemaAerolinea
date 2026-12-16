@@ -1,0 +1,11 @@
+bin/
+*.class
+
+# Java IDE metadata
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
